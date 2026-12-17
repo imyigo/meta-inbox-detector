@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta Inbox Detector</title>
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<header>
+  <div><h1>Meta Inbox Detector</h1><p data-t="tagline"></p></div>
+  <button id="lang" class="quiet" type="button"></button>
+</header>
+<main>
+  <section>
+    <h2 data-t="inboxes"></h2>
+    <p data-t="inboxesHelp"></p>
+    <ul id="list"></ul>
+    <form id="add">
+      <label><span data-t="link"></span><input id="link" type="url" required placeholder="https://business.facebook.com/latest/inbox/all?…"></label>
+      <label><span data-t="name"></span><input id="name" required maxlength="60"></label>
+      <button type="submit" data-t="addInbox"></button>
+    </form>
+    <p class="note" data-t="safeHelp"></p>
+  </section>
+
+  <section>
+    <h2 data-t="server"></h2>
+    <p data-t="serverHelp"></p>
+    <label class="check"><input id="serverOn" type="checkbox"><span data-t="serverOn"></span></label>
+    <label><span data-t="serverUrl"></span><input id="serverUrl" type="text" spellcheck="false"></label>
+    <dl><dt data-t="state"></dt><dd id="state"></dd><dt data-t="code"></dt><dd><code id="code"></code></dd></dl>
+  </section>
+
+  <section>
+    <h2 data-t="sheets"></h2>
+    <p data-t="sheetsHelp"></p>
+    <label class="check"><input id="sheetsOn" type="checkbox"><span data-t="sheetsOn"></span></label>
+    <label><span data-t="sheetsUrl"></span><input id="sheetsUrl" type="url" placeholder="https://script.google.com/macros/s/…/exec"></label>
+    <label><span data-t="secret"></span><input id="secret" type="password" autocomplete="off"></label>
+    <label><span data-t="folder"></span><input id="folder" type="text" spellcheck="false" placeholder="https://drive.google.com/drive/folders/…"></label>
+    <p class="hint" data-t="folderHelp"></p>
+    <label><span data-t="minutes"></span><input id="minutes" type="number" min="1" max="1440"></label>
+    <div class="row"><button id="makeSecret" class="quiet" type="button" data-t="makeSecret"></button><button id="test" class="quiet" type="button" data-t="test"></button><button id="sync" class="quiet" type="button" data-t="sync"></button></div>
+    <p id="lastSync" class="note"></p>
+  </section>
+
+  <section>
+    <h2 data-t="transfer"></h2>
+    <p data-t="transferHelp"></p>
+    <textarea id="json" rows="5" spellcheck="false"></textarea>
+    <div class="row"><button id="export" class="quiet" type="button" data-t="export"></button><button id="import" class="quiet" type="button" data-t="import"></button></div>
+  </section>
+</main>
+<footer><button id="save" type="button" data-t="save"></button><span id="msg" role="status"></span></footer>
+<script src="options.js"></script>
+</body>
+</html>

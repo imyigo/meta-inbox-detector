@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Meta Inbox Detector",
+  "version": "2.0.0",
+  "description": "Read-only bridge from your own Meta Business Suite inbox to Google Sheets and MCP clients. Never clicks, never replies.",
+  "minimum_chrome_version": "116",
+  "permissions": ["scripting", "storage", "alarms"],
+  "host_permissions": ["https://business.facebook.com/latest/inbox/*"],
+  "optional_host_permissions": ["https://script.google.com/*", "https://script.googleusercontent.com/*"],
+  "background": { "service_worker": "background.js" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "action": { "default_title": "Meta Inbox Detector" }
+}
